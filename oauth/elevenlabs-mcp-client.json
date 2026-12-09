@@ -1,0 +1,21 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Kimchour/animation-studio-ai@main/oauth/elevenlabs-mcp-client.json",
+  "client_name": "Animation Studio AI",
+  "client_uri": "https://github.com/Kimchour/animation-studio-ai",
+  "redirect_uris": [
+    "http://127.0.0.1:49281/oauth/callback",
+    "http://127.0.0.1:49282/oauth/callback",
+    "http://127.0.0.1:49283/oauth/callback",
+    "http://127.0.0.1:49284/oauth/callback",
+    "http://localhost:49281/oauth/callback",
+    "http://localhost:49282/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
